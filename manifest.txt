@@ -1,0 +1,5 @@
+rts-engine-manifest 1
+soubor=rts_game.exe
+commit=4afd0610bd3062019c47b8faf8519c9eb6689eee
+sha256=fe319811c3045f867744557f88d195c52702890b6be38c6d4dee15b1a4251ada
+velikost=2564096
